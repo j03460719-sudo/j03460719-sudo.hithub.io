@@ -16,9 +16,9 @@ body {
 
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
 
-    padding: 20px;
+    
 }
 
 
@@ -121,7 +121,7 @@ button:hover {
 
     transform: translateY(0) scale(1);
 
-    max-height: 1000px;
+    max-height: 7000px;
     margin-top: 20px;
 }
 
