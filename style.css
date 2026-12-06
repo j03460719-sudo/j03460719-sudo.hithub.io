@@ -1,0 +1,196 @@
+/* CONFIGURACION GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background: #170F2D;
+    color: #F1EAFE;
+
+    font-family: monospace;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+
+/* CONTENEDOR */
+
+.container {
+    width: 100%;
+    max-width: 550px;
+    margin:0 auto;
+    text-align: center;
+}
+
+
+/* PANTALLA INICIAL */
+
+.welcome h1 {
+    color: #D6C5F2;
+    font-size: 30px;
+}
+
+.welcome p {
+    color: #BCA6DC;
+    line-height: 1.7;
+}
+
+
+/* SOBRE */
+
+.envelope {
+    font-size: 90px;
+    margin: 35px 0;
+    color: #C5A3FF;
+
+    animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+}
+
+
+/* BOTON */
+
+button {
+    background: #6941A5;
+    color: white;
+
+    border: 3px solid #9876D4;
+
+    padding: 15px 25px;
+
+    font-family: monospace;
+    font-size: 16px;
+
+    cursor: pointer;
+
+    box-shadow: 4px 4px 0 #110A20;
+}
+
+button:hover {
+    background: #8259BD;
+}
+
+
+/* CARTA */
+
+.letter {
+    background: #E9DDF7;
+    color: #38234E;
+
+    padding: 30px 22px;
+
+    border: 6px solid #9876D4;
+
+    box-shadow: 8px 8px 0 #0D0718;
+
+    opacity: 0;
+
+    transform: translateY(35px) scale(0.95);
+
+    max-height: 0;
+    overflow: hidden;
+
+    transition: all 1s ease;
+}
+
+
+/* CARTA ABIERTA */
+
+.letter.show {
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+
+    max-height: 1000px;
+    margin-top: 20px;
+}
+
+
+/* TITULO DE LA CARTA */
+
+.letter h2 {
+    color: #6941A5;
+    font-size: 27px;
+}
+
+
+/* MARCO DE FOTOGRAFIA */
+
+.photo-frame {
+    background: #FFFFFF;
+
+    padding: 10px;
+
+    border: 4px solid #6941A5;
+
+    box-shadow: 5px 5px 0 #B49ACF;
+
+    width: 85%;
+    max-width: 320px;
+
+    margin: 25px auto;
+}
+
+.photo-frame img {
+    width: 100%;
+    display: block;
+}
+
+
+/* MENSAJE */
+
+.message {
+    text-align: left;
+
+    line-height: 1.9;
+
+    font-size: 15px;
+
+    color: #49365D;
+}
+
+
+/* FIRMA */
+
+.signature {
+    margin-top: 30px;
+
+    color: #6941A5;
+
+    font-weight: bold;
+}
+
+
+/* MOVILES */
+
+@media (max-width: 480px) {
+
+    .welcome h1 {
+        font-size: 24px;
+    }
+
+    .letter {
+        padding: 22px 15px;
+    }
+
+}
